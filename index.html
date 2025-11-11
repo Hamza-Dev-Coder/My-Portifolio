@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">Logo or Name</div>
+        <nav class="nav">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Project</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-left">
+            <div class="profile-img"><img id="myimage" src="./Gemini_Generated_Image_bs2lv0bs2lv0bs2l.png" alt="My Profile"></div>
+        </div>
+        <div class="hero-right">
+            <h1>Hello, I am Hamza Hanif</h1>
+            <p>I work somewhat much but aming everything, you can tell me.</p>
+            <button class="btn">Hire Me</button>
+        </div>
+    </section>
+    <section class="skills">
+        <h2>Skills</h2>
+        <div class="skills-container">
+            <div class="skill-box">HTML</div>
+            <div class="skill-box">CSS</div>
+            <div class="skill-box">JavaScript</div>
+            <div class="skill-box">React</div>
+        </div>
+    </section>
+    <section class="projects">
+        <h2>Projects</h2>
+        <div class="projects-container">
+            <div class="project-card">Project 1</div>
+            <div class="project-card">Project 2</div>
+            <div class="project-card">Project 3</div>
+            <div class="project-card">Project 4</div>
+        </div>
+    </section>
+    <section class="contact">
+        <div class="contact-left">
+            <h2>Contact</h2>
+            <form>
+                <input type="text" placeholder="Name">
+                <input type="email" placeholder="Email">
+                <textarea placeholder="Message"></textarea>
+                <button class="btn">Send</button>
+            </form>
+        </div>
+        <div class="contact-right">
+            <h2>Contact</h2>
+            <div class="social-links">
+                <a href="https://www.facebook.com/share/14NUwf3THJP/" target="_blank">
+                    <img src="data:image/png;base64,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" alt="Facebook">
+                </a>
+                <a href="mailto:email.hamzahanif@gmail.com" target="_blank">
+                    <img src="data:image/png;base64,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" alt="Gmail">
+                </a>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <p>© 2025 Hamza Hanif. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
